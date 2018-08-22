@@ -1,4 +1,4 @@
-This page will show the Pattens for using go4api, it includes:
+This page will show the Patterns for using go4api, it includes:
   
 ## 1. Basic Execution (no data dependency)
 -- Single data hard-coded test case (json)  
