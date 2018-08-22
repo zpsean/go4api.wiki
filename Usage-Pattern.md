@@ -1,7 +1,7 @@
 # This page will show the Pattens for using go4api, it includes:
 ## 1. Basic Execution (no data dependency)
--- Single data hard-coded test case (json) 
--- Multiple data hard-coded test cases (jsons), with priority and dependency 
+-- Single data hard-coded test case (json)  
+-- Multiple data hard-coded test cases (jsons), with priority and dependency  
 -- Single template json with csv data files(s), the csv data to render the json 
 -- Single template json with csv data files(s), the csv data to render the json, with priority and dependency 
 
