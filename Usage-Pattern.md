@@ -4,7 +4,7 @@ This page will show the Patterns for using go4api, it includes:
 -- Single data hard-coded test case (json)  
 -- Multiple data hard-coded test cases (jsons), with priority and dependency  
 -- Single template json with csv data files(s), the csv data to render the json  
--- Single template json with csv data files(s), the csv data to render the json, with priority and dependency  
+-- Multiple template jsons with csv data files(s), the csv data to render the json, with priority and dependency  
 
 ## 2. Scenarion Execution (has data dependency)
 -- Parent case with outputs file  
