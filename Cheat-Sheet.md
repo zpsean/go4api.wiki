@@ -1,1 +1,1 @@
-![cheatsheet](https://github.com/zpsean/go4api/blob/master/CheatSheet.png)[cheatsheet](https://github.com/zpsean/go4api/blob/master/CheatSheet.png)
+![cheatsheet](https://github.com/zpsean/go4api/blob/master/CheatSheet2.png)[cheatsheet](https://github.com/zpsean/go4api/blob/master/CheatSheet2.png)
