@@ -1,15 +1,68 @@
-This page will show the Patterns for using go4api, it includes:
-  
-## 1. Basic Execution (no data dependency)
--- Single data hard-coded test case (json)  
--- Multiple data hard-coded test cases (jsons), with priority and dependency  
--- Single template json with csv data files(s), the csv data to render the json  
--- Multiple template jsons with csv data files(s), the csv data to render the json, with priority and dependency  
+## User Guide  
 
-## 2. Scenarion Execution (has data dependency)
--- Parent case with outputs file  
--- Child case with inputs file, along with dependency  
+### Contents  
 
-## 3. Fuzz testing
--- Mutation testing, based on the valid test data base  
--- Random testing, based on the definition of the API and its required fields  
+
+** Basic Syntax ** 
+```js
+[
+  {
+    "Syntax-001": {
+      "priority": "1",
+      "parentTestCase": "root",
+      "inputs": ["s1ParentTestCase_out.csv", "join", "s1ParentTestCase_out2.csv"],
+      "request": {
+        "method": "GET|POST|PUT|DELETE",
+        "path": "https://api.douban.com/v2/movie/top250",
+        "headers": {
+          "User-Agent": ""
+        },
+        "queryString": {
+          "pageIndex": "1",
+          "pageSize": "12"
+        },
+        "payload": {
+          "text": {
+            "id": "1000000001",
+            "Name": "Name",
+            "province": "province",
+            "city": "city"
+          }
+        }
+      },
+      "response": {
+        "status": {
+          "Equals": 200
+        },
+        "headers": {
+          "Content-Type": {
+            "Contains": "application/json"
+          }
+        },
+        "body": {
+          "$.start": {
+            "GreaterOrEquals": 0
+          }
+        }
+      },
+      "outputs": [{
+        "filename": "s2ParentTestCase_out.csv",
+        "format": "csv",
+        "data": {
+          "title": ["$.subjects.0.title"],
+          "count2": [20]
+        }
+      }]
+    }
+  }
+]
+```
+### Getting Started  
+
+### Tutorials  
+
+### Go4Api  
+
+
+
+ 
