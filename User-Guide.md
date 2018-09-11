@@ -67,7 +67,14 @@
 ### Tutorials  
 
 ### Go4Api  
+TestCase Priority: priority  
+TestCase Dependency:  parentTestCase  
+...  
+inputs  
+outputs  
+
+**Response Lookup**  
+**Assertion**  
 
 
 
- 
