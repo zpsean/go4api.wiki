@@ -1,7 +1,7 @@
 ## User Guide  
 
 ### Contents  
-- [Getting Started](#getting-tarted)
+- [Getting Started](#getting-started)
 - [Tutorials](#tutorials)
 
 **Basic Syntax**
