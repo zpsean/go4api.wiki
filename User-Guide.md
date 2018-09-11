@@ -3,7 +3,7 @@
 ### Contents  
 
 
-**Basic Syntax   
+**Basic Syntax**
 ```js
 [
   {
@@ -47,14 +47,16 @@
           }
         }
       },
-      "outputs": [{
-        "filename": "s2ParentTestCase_out.csv",
-        "format": "csv",
-        "data": {
-          "title": ["$.subjects.0.title"],
-          "count2": [20]
+      "outputs": [
+        {
+          "filename": "s2ParentTestCase_out.csv",
+          "format": "csv",
+          "data": {
+            "title": ["$.subjects.0.title"],
+            "count2": [20]
+          }
         }
-      }]
+      ]
     }
   }
 ]
