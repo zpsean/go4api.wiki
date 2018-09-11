@@ -1,13 +1,14 @@
 ## User Guide  
 
 ### Contents  
-
+- [Getting Started](#getting-tarted)
+- [Tutorials](#tutorials)
 
 **Basic Syntax**
 ```js
 [
   {
-    "Syntax-001": {
+    "TestCase-Syntax-001": {
       "priority": "1",
       "parentTestCase": "root",
       "inputs": ["s1ParentTestCase_out.csv", "join", "s1ParentTestCase_out2.csv"],
