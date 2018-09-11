@@ -10,10 +10,14 @@ Go4Api aims to the testing difficulty faced to QA, which is different from Devel
 -- Single template json with csv data files(s), the csv data to render the json  
 -- Multiple template jsons with csv data files(s), the csv data to render the json, with priority and dependency  
 
-**2. Scenarion Execution (has data dependency)**
+**2. Scenario Execution (has data dependency)**
 -- Parent case with outputs file  
 -- Child case with inputs file, along with dependency  
 
 **3. Fuzz testing**
 -- Mutation testing, based on the valid test data base  
 -- Random testing, based on the definition of the API and its required fields  
+
+**4. Conversion**
+-- Convert Har file to file can be recognized by Go4Api 
+-- Convert Swagger API file to file can be recognized by Go4Api   
