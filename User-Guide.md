@@ -75,6 +75,8 @@ outputs
 
 **Response Lookup**  
 **Assertion**  
-
+  
+Fuzz Rules  
+Mutation Rules  
 
 
