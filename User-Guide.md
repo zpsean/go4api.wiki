@@ -3,7 +3,7 @@
 ### Contents  
 
 
-** Basic Syntax ** 
+**Basic Syntax   
 ```js
 [
   {
@@ -27,7 +27,9 @@
             "Name": "Name",
             "province": "province",
             "city": "city"
-          }
+          },
+          "filename": "uploadfile.xlsx",
+          "name": "excel"
         }
       },
       "response": {
