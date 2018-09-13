@@ -228,6 +228,9 @@ There supports the assertion keys:
 - Match`(uses regular expression to assert String)`             
 
 ### 8. Scenarios - Multiple APIs has Data Dependency
+`inputs` and `outputs` plays the channel role for data transfer. That is, parent(s) generate the outputs files, then child test case(s) use the outputs files as inputs, drive the child test case(s), the child test case(s) can generate there own outputs files, and so on.
+
+samples can be found under [scenarios samples](https://github.com/zpsean/go4api/tree/master/samples/scenarios). 
 
 ### 9. Mutation Test  
 **9.1 Fuzz Test - Mutation Test** 
