@@ -113,7 +113,7 @@ In Go4Api, the `response` has the structure with assertion key, expected results
 ### 5. Inputs
 **5.1 `inputs` syntax**  
 ```js
-[<file_1.csv>, <operator 1>, <file_2.csv>, <operator 2 >, <file_3.csv>, ...]
+"inputs": [<file_1.csv>, <operator 1>, <file_2.csv>, <operator 2 >, <file_3.csv>, ...]
 ```
 **5.1 `inputs` file operator**  
 There supports file operators:
@@ -122,6 +122,28 @@ There supports file operators:
 - Append `(if two files have some same header fields, will append the latter csv field(s) to former csv field(s))`   
 
 ### 6. Outputs
+**6.1 `onputs` syntax** 
+```js
+"outputs": [
+        {
+          "filename": "out_file_1.csv"
+          "format": "csv",
+          "data": {
+            "<csv header>": ["$.subjects.0.title"],
+            "<csv header>": [[20, 30]]
+          }
+        },
+        {
+          "filename": "out_file_2.csv",
+          "format": "csv",
+          "data": {
+            "<csv header>": [<body lookup path>, "$.subjects.0.title"],
+            "<csv header>": [20]
+          }
+        }
+      ]
+```
+
 ### 7. Assertion Key in `response` and `outputs`
 There supports the assertion keys:
 - Equals `(for all types)` 
