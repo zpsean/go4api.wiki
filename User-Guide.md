@@ -77,15 +77,15 @@
 - parentTestCase  
 - inputs  
 - request  
- - method `(GET|POST|PUT|DELETE)`  
- - path  
- - headers  
- - queryString  
- - payload `(for PSOT/PUT body)`  
+  - method `(GET|POST|PUT|DELETE)`  
+  - path  
+  - headers  
+  - queryString  
+  - payload `(for PSOT/PUT body)`  
 - response  
- - status `(200, 201, etc.)`  
- - headers  
- - body `(response body)` 
+  - status `(200, 201, etc.)`  
+  - headers  
+  - body `(response body)` 
 - outputs  
   
 **Response Lookup**  
