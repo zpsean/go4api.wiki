@@ -10,6 +10,10 @@
 - [Outputs](#6-outputs)
 - [Assertion Key in response and outputs](#7-assertion-key-in-response-and-outputs)
 - [Scenarios - Multiple APIs Data Dependency](#8-scenarios---multiple-apis-data-dependency)
+- [Mutation Test]()
+- [Fuzz Test Based on Definition, Random]()
+- [Conversion]()
+- [Reports]()
 
 ### Syntax
 **Basic Test Case Json Syntax**
@@ -254,3 +258,7 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
 **11.1 Har conversion**  
 
 **11.2 Swagger conversion**
+
+### 12. Reports
+
+
