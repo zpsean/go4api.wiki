@@ -248,8 +248,9 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
 Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.  
 
 **9.1 Fuzz Test - Mutation Test**  
-Prepare a Test Case, samples can be found under [mutation samples](https://github.com/zpsean/go4api/tree/master/samples/mutation), then get results like
+Prepare a Test Case, samples can be found under [mutation samples](https://github.com/zpsean/go4api/tree/master/samples/mutation), then get results like:
 ```js
+...
 MutationTestCase-001-M-H-S-8            1  root                          Fail      MutationTeseCase.json         .                                 200
 Update/Set header key: User-Agent, `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_4) AppleWebKit/537.36 ...
 ...
@@ -313,7 +314,7 @@ Below shows a snippet about the Muatation Rules:
 **11.2 Swagger conversion**
 
 ### 12. Reports
-While running Go4Api, some reports displayed on console, like.
+While running Go4Api, some reports displayed on console, like:
 ```js
 ...
 SecondTestCase-dt1-3                    2  root                          Success   SecondTeseCase.json           SecondTeseCase_dt1.csv        1   200
