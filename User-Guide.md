@@ -71,9 +71,10 @@
 **3.1 Layout:**  
 - Each Json file is an Array of Test Cases  
 - Each Test Case is also Json
+- Each Test Case Json has the Test Case Name as the key, make sure it is distinct  
   
 **3.2 Keywords:** 
-- priority  
+- priority `(required)`  
 - parentTestCase  
 - inputs  
 - request  
@@ -81,14 +82,26 @@
   - path  
   - headers  
   - queryString  
-  - payload `(for PSOT/PUT body)`  
+  - payload `(required for PSOT/PUT body)`  
 - response  
   - status `(200, 201, etc.)`  
   - headers  
   - body `(response body)` 
 - outputs  
   
-**3.2 Results lookup path in `response body`**  
+### 4. Results lookup path in `response body`  
+**4.1 `response` structure  
+In Go4Api, the `response` has the structure with assertion key, expected results, actual results
+```js
+- response  
+  - status
+    - <assertion key> <expected results>
+  - headers  
+    - <header key> <assertion key> <expected results>
+  - body  
+    - <body lookup path> <assertion key> <expected results>
+```
+
 Go4Api support the path lookup in the response body, using syntax like below  
 ```js
 "$.start"
