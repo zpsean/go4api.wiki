@@ -1,8 +1,14 @@
 ## User Guide  
 
 ### Contents  
-- [Getting Started](#getting-started)
-- [Tutorials](#tutorials)
+- [Getting Started](#1-getting-started)
+- [Tutorials](#2-tutorials)
+- [Test Case Json Layout and Fields](#3-test-case-json-layout-and-fields)
+- [Results lookup path in response body](#4-results-lookup-path-in-response-body)
+- [Inputs](#5-inputs)
+- [Outputs](#6-outputs)
+- [Assertion Key in response and outputs](#7-assertion-key-in-response-and-outputs)
+- [Scenarios - Multiple APIs Data Dependency](#8-scenarios---multiple-apis-data-dependency)
 
 **Basic Test Case Json Syntax**
 ```js
@@ -227,7 +233,7 @@ There supports the assertion keys:
 - NotHas `(check if Array/Slice does not has item)`            
 - Match`(uses regular expression to assert String)`             
 
-### 8. Scenarios - Multiple APIs has Data Dependency
+### 8. Scenarios - Multiple APIs Data Dependency
 `inputs` and `outputs` plays the channel role for data transfer. That is, parent(s) generate the outputs files, then child test case(s) use the outputs files as inputs, drive the child test case(s), the child test case(s) can generate there own outputs files, and so on.
 
 samples can be found under [scenarios samples](https://github.com/zpsean/go4api/tree/master/samples/scenarios). 
