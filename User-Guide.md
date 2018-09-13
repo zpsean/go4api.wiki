@@ -248,7 +248,7 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
 Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.  
 
 **9.1 Fuzz Test - Mutation Test**  
-Prepare a Test Case, samples can be found under [mutation samples](https://github.com/zpsean/go4api/tree/master/samples/mutation), then get results like:
+Prepare a Test Case, samples can be found under [mutation samples](https://github.com/zpsean/go4api/tree/master/samples/mutation), then get results on console like:
 ```js
 ...
 MutationTestCase-001-M-H-S-8            1  root                          Fail      MutationTeseCase.json         .                                 200
