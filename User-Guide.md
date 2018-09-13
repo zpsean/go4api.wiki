@@ -249,7 +249,7 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
  
 **9.2 Fuzz Test - Mutation Rules** 
 
-### 10. Fuzz Test - Random  
+### 10. Fuzz Test Based on Definition, Random  
 **10.1 Fuzz Test - Random Test**  
 
 **10.2 Fuzz Test - Random Rules**   
