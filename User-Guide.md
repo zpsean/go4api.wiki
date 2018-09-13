@@ -245,7 +245,7 @@ There supports the assertion keys:
 samples can be found under [scenarios samples](https://github.com/zpsean/go4api/tree/master/samples/scenarios). 
 
 ### 9. Mutation Test  
-Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.
+Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.  
 **9.1 Fuzz Test - Mutation Test** 
  
 **9.2 Fuzz Test - Mutation Rules** 
