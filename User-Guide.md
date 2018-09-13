@@ -66,7 +66,7 @@
 
 ### 2. Tutorials  
 
-### 3. Test Case Json Layout Keywords   
+### 3. Test Case Json Layout and Keywords   
   
 **3.1 Layout:**  
 - Each Json file is an Array of Test Cases  
@@ -88,7 +88,16 @@
   - body `(response body)` 
 - outputs  
   
-**Response Lookup**  
+**3.2 Results lookup path in `response body`**  
+Go4Api support the path lookup in the response body, using syntax like below  
+```js
+"$.start"
+"$.subjects.#"
+"$.total"
+"$.subjects.0.title"
+```
+
+**3.3 Assertion Key in `response` and `outputs`**  
 **Assertion**  
   
 Fuzz Rules  
