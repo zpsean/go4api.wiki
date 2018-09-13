@@ -4,7 +4,7 @@
 - [Getting Started](#getting-started)
 - [Tutorials](#tutorials)
 
-**Basic Syntax**
+**Basic Test Case Json Syntax**
 ```js
 [
   {
@@ -62,16 +62,24 @@
   }
 ]
 ```
-### Getting Started  
+### 1. Getting Started  
 
-### Tutorials  
+### 2. Tutorials  
 
-### Go4Api  
-TestCase Priority: priority  
-TestCase Dependency:  parentTestCase  
-...  
-inputs  
-outputs  
+### 3. Test Case Json Layout Keywords   
+  
+**3.1 Layout:**  
+- Each Json file is an Array of Test Cases  
+- Each Test Case is also Json
+  
+**3.2 Keywords:** 
+- priority  
+- parentTestCase  
+- inputs  
+- request  
+- response  
+- outputs
+  
 
 **Response Lookup**  
 **Assertion**  
