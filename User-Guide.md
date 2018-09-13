@@ -90,7 +90,7 @@
 - outputs  
   
 ### 4. Results lookup path in `response body`  
-**4.1 `response` structure  
+**4.1 `response` structure**  
 In Go4Api, the `response` has the structure with assertion key, expected results, actual results
 ```js
 - response  
@@ -102,7 +102,7 @@ In Go4Api, the `response` has the structure with assertion key, expected results
     - <body lookup path> <assertion key> <expected results>
 ```
 
-Go4Api support the path lookup in the response body, using syntax like below  
+**4.2 Go4Api supports the actual results search in `response body` using lookup path, the syntax like**  
 ```js
 "$.start"
 "$.subjects.#"
