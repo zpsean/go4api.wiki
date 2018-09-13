@@ -249,8 +249,8 @@ Mutation Test starts with a Snapshot of a working request/response, traverses al
 
 **9.1 Fuzz Test - Mutation Test** 
  
-**9.2 Fuzz Test - Mutation Rules** 
-Below shows a snipsis about the Muation Rules:
+**9.2 Fuzz Test - Mutation Rules**   
+Below shows a snippet about the Muatation Rules:  
 ```js
 //----------------------------------------------
 //------- Mutation Rules - Types ---------------
