@@ -110,7 +110,25 @@ In Go4Api, the `response` has the structure with assertion key, expected results
 "$.subjects.0.title"
 ```
 
-**3.3 Assertion Key in `response` and `outputs`**  
+### 5. Inputs
+### 6. Outputs
+### 7. Assertion Key in `response` and `outputs`
+There supports the assertion keys:
+- Equals `(for all types)` 
+- NotEquals `(for all types)`        
+- Contains `(for String)`      
+- StartsWith `(for String)`        
+- EndsWith `(for String)`          
+- Less `(for String)`              
+- LessOrEquals `(for String)`      
+- Greater `(for Numbers)`           
+- GreaterOrEquals `(for Numbers)`   
+- In `(check if item is in Array/Slice)`               
+- NotIn `(check if item is not in Array/Slice)`            
+- Has `(check if Array/Slice has item)`              
+- NotHas `(check if Array/Slice does not has item)`            
+- Match`(uses regular expression to assert String)`             
+
 **Assertion**  
   
 Fuzz Rules  
