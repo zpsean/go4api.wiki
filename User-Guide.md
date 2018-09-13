@@ -225,8 +225,8 @@ There supports the assertion keys:
 - Contains `(for String)`      
 - StartsWith `(for String)`        
 - EndsWith `(for String)`          
-- Less `(for String)`              
-- LessOrEquals `(for String)`      
+- Less `(for Numbers)`              
+- LessOrEquals `(for Numbers)`      
 - Greater `(for Numbers)`           
 - GreaterOrEquals `(for Numbers)`   
 - In `(check if item is in Array/Slice)`               
