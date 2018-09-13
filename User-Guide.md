@@ -247,8 +247,28 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
 ### 9. Mutation Test  
 Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.  
 
-**9.1 Fuzz Test - Mutation Test** 
- 
+**9.1 Fuzz Test - Mutation Test**  
+Prepare a Test Case, samples can be found under [mutation samples](https://github.com/zpsean/go4api/tree/master/samples/mutation), then get results like
+```js
+MutationTestCase-001-M-H-S-8            1  root                          Fail      MutationTeseCase.json         .                                 200
+Update/Set header key: User-Agent, `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_4) AppleWebKit/537.36 ...
+...
+
+MutationTestCase-001-M-QS-S-15          5  root                          Fail      MutationTeseCase.json         .                                 200
+Update/Set header key: pageIndex, `1`, `true`
+[{"AssertionResults":"Failed","ReponsePart":"Body","FieldName":"$.total","AssertionKey":"Equals", ...
+...
+
+MutationTestCase-001-M-QS-D-1           6  root                          Fail      MutationTeseCase.json         .                                 200
+Remove querystring key: `pageIndex`
+[{"AssertionResults":"Failed","ReponsePart":"Body","FieldName":"$.total","AssertionKey":"Equals", ...
+...
+
+MutationTestCase-001-M-QS-D-0           8  root                          Fail      MutationTeseCase.json         .                                 200
+Remove all querystring
+[{"AssertionResults":"Failed","ReponsePart":"Body","FieldName":"$.total","AssertionKey":"Equals", ...
+...
+```
 **9.2 Fuzz Test - Mutation Rules**   
 Below shows a snippet about the Muatation Rules:  
 ```js
