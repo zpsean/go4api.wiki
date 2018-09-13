@@ -246,14 +246,46 @@ samples can be found under [scenarios samples](https://github.com/zpsean/go4api/
 
 ### 9. Mutation Test  
 Mutation Test starts with a Snapshot of a working request/response, traverses all the key/value(s) or node(s) under request `headers`, `queryString`, `payload`, to mutate them (includes update, add, delete) which results in new Test Case(s) called Mutation Cases, finally, execute all these Mutation Cases to see how the API(s) works.  
+
 **9.1 Fuzz Test - Mutation Test** 
  
 **9.2 Fuzz Test - Mutation Rules** 
+Below shows a snipsis about the Muation Rules:
+```js
+//----------------------------------------------
+//------- Mutation Rules - Types ---------------
+//----------------------------------------------
+//------ mutation: if normal char 
+// (1) -> empty ("")
+// (2) -> blank (" ")
+// (3) -> prefix blank (" " + previousValue)
+// (4) -> suffix blank (previousValue + " ")
+// (5) -> mid blank (previousValue[0:2] + " " + previousValue[2:])
+// (6) -> only one char (previousValue[0])
+// (7) -> longlong string (strings.Repeat(previousValue, 50)
+// (8) -> special char(s) (~!@#$%^&*()_+{}[]<>?)
+// (9) -> null
+// (10) -> change type (simple, i.e. to float64/bool...)
+// (11) -> change type (complex, i.e. object, arrary)
+// (12) -> remove this node
+
+//------ mutation: if not normal char -> all number
+// (1) -> empty ("")
+// (2) -> blank (" ")
+// (3) -> not all number (char + previousValue[1:] / previousValue[0:-1] + char)
+// (4) -> null
+// (5) -> change type (simple, i.e. to float64/bool...)
+// (6) -> change type (complex, i.e. object, arrary)
+// (7) -> remove this node
+
+...
+```
 
 ### 10. Fuzz Test Based on Definition, Random  
 **10.1 Fuzz Test - Random Test**  
 
 **10.2 Fuzz Test - Random Rules**   
+
 
 ### 11. Conversion  
 **11.1 Har conversion**  
