@@ -296,7 +296,14 @@ Below shows a snippet about the Muatation Rules:
 While running Go4Api, some reports displayed on console, like.
 ```js
 ...
-
+SecondTestCase-dt1-3                    2  root                          Success   SecondTeseCase.json           SecondTeseCase_dt1.csv        1   200
+...
+====> Priority 2 ended! 
+...
+====> Priority 3 starts!
+SecondTestCase-dt2-3                    3  root                          Fail      SecondTeseCase.json           SecondTeseCase_dt2.csv        1   200
+[{"AssertionResults":"Failed","ReponsePart":"Status","FieldName":"status","AssertionKey":"Equals","ActualValue":200,"ExpValue":500}]
+...
 ---------------------------------------------------------------------------
 ----- Total 12 Cases in template -----
 ----- Total 12 Cases put onto tcTree -----
