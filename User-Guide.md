@@ -64,7 +64,7 @@
 ```
 
 **Test Case Json with Variables driven by related Data file (.csv)**  
-Json file
+Json file with variables `{{.xxx}}`  
 ```js
 [
   {
@@ -87,7 +87,7 @@ Data file (.csv)
 ```csv
 tcid,priority,parentTestCase,statuscode
 dt1-01,1,root,200
-dt1-02,2,TestCase-Syntax-dt1-01,200
+dt1-02,2,TestCase-Syntax-dt1-01,400
 ```
 Two Test Case will be generated based on the rows in Data file, they are:
 ```js
@@ -120,7 +120,7 @@ Two Test Case will be generated based on the rows in Data file, they are:
     ...
       "response": {
         "status": {
-          "Equals": 500
+          "Equals": 400
         },
     ...
   }
