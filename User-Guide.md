@@ -66,14 +66,14 @@
 
 ### 2. Tutorials  
 
-### 3. Test Case Json Layout and Keywords   
+### 3. Test Case Json Layout and Fields   
   
 **3.1 Layout:**  
 - Each Json file is an Array of Test Cases  
 - Each Test Case is also Json
 - Each Test Case Json has the Test Case Name as the key, make sure it is distinct  
   
-**3.2 Keywords:** 
+**3.2 Fields:** 
 - priority `(required)`  
 - parentTestCase  
 - inputs  
