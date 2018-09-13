@@ -295,6 +295,8 @@ Below shows a snippet about the Muatation Rules:
 ### 12. Reports
 While running Go4Api, some reports displayed on console, like.
 ```js
+...
+
 ---------------------------------------------------------------------------
 ----- Total 12 Cases in template -----
 ----- Total 12 Cases put onto tcTree -----
@@ -303,7 +305,7 @@ While running Go4Api, some reports displayed on console, like.
 ----- Total 8 Cases Success -----
 ----- Total 3 Cases Fail -----
 ---------------------------------------------------------------------------
-Report Generated at: /Users/pingzhu/Downloads/go/run/testresults/2018-09-13 10:27:19.670974342 +0800 CST m=+0.001693383/index.html
+Report Generated at: /Users/testresults/2018-09-13 10:27:19.670974342 +0800 CST m=+0.001693383/index.html
 Execution Finished at: 2018-09-13 10:27:29.36250866 +0800 CST m=+9.693603759
 ```
 After execution finished, the Reports generated under target results folder, including the .log file with all cases' execution details in Json Lines and the UI reports. 
