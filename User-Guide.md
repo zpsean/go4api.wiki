@@ -63,7 +63,7 @@
 ]
 ```
 
-**Test Case Json with Variables and related Data file (.csv)**  
+**Test Case Json with Variables driven by related Data file (.csv)**  
 Json file
 ```js
 [
