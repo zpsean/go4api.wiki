@@ -1,6 +1,7 @@
 ## User Guide  
 
 ### Contents  
+- [Syntax](#syntax)
 - [Getting Started](#1-getting-started)
 - [Tutorials](#2-tutorials)
 - [Test Case Json Layout and Fields](#3-test-case-json-layout-and-fields)
@@ -10,6 +11,7 @@
 - [Assertion Key in response and outputs](#7-assertion-key-in-response-and-outputs)
 - [Scenarios - Multiple APIs Data Dependency](#8-scenarios---multiple-apis-data-dependency)
 
+### Syntax
 **Basic Test Case Json Syntax**
 ```js
 [
