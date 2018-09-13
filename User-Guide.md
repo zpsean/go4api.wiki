@@ -293,5 +293,26 @@ Below shows a snippet about the Muatation Rules:
 **11.2 Swagger conversion**
 
 ### 12. Reports
-
+While running Go4Api, some reports displayed on console, like.
+```js
+---------------------------------------------------------------------------
+----- Total 12 Cases in template -----
+----- Total 12 Cases put onto tcTree -----
+----- Total 1 Cases Skipped (Not Executed, due to Parent Failed) -----
+----- Total 11 Cases Executed -----
+----- Total 8 Cases Success -----
+----- Total 3 Cases Fail -----
+---------------------------------------------------------------------------
+Report Generated at: /Users/pingzhu/Downloads/go/run/testresults/2018-09-13 10:27:19.670974342 +0800 CST m=+0.001693383/index.html
+Execution Finished at: 2018-09-13 10:27:29.36250866 +0800 CST m=+9.693603759
+```
+After execution finished, the Reports generated under target results folder, including the .log file with all cases' execution details in Json Lines and the UI reports. 
+```js
+testresults/
+└── 2018-09-10\ 07:42:20.804070777\ +0800\ CST\ m=+0.001524050
+    ├── 2018-09-10\ 07:42:20.804070777\ +0800\ CST\ m=+0.001524050.log
+    ├── index.html
+    ├── js
+    └── style
+```
 
