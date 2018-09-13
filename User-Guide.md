@@ -161,7 +161,19 @@ There supports the assertion keys:
 - NotHas `(check if Array/Slice does not has item)`            
 - Match`(uses regular expression to assert String)`             
 
-### Fuzz Rules  
-### Mutation Rules  
+### 8. Scenarios - Multiple APIs has Data Dependency
 
+### 9. Mutation Test  
+**9.1 Fuzz Test - Mutation Test** 
+ 
+**9.2 Fuzz Test - Mutation Rules** 
 
+### 10. Fuzz Test - Random  
+**10.1 Fuzz Test - Random Test**  
+
+**10.2 Fuzz Test - Random Rules**   
+
+### 11. Conversion  
+**11.1 Har conversion**  
+
+**11.2 Swagger conversion**
