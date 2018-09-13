@@ -62,6 +62,72 @@
   }
 ]
 ```
+
+**Test Case Json with Variables and related Data file (.csv)**
+Json file
+```js
+[
+  {
+    "TestCase-Syntax-{{.tcid}}": {
+      "priority": "{{.priority}}",
+      "parentTestCase": "{{parentTestCase}}",
+      "inputs": ["s1ParentTestCase_out.csv", "join", "s1ParentTestCase_out2.csv"],
+      "request": {
+        "method": "GET",
+    ...
+      "response": {
+        "status": {
+          "Equals": {{.statuscode}}
+        },
+    ...
+  }
+]
+```
+Data file (.csv)
+```csv
+tcid,priority,parentTestCase,statuscode
+dt1-01,1,root,200
+dt1-02,2,TestCase-Syntax-dt1-01,200
+```
+Two Test Case will be generated based on the rows in Data file, they are:
+```js
+[
+  {
+    "TestCase-Syntax-dt1-01": {
+      "priority": "1",
+      "parentTestCase": "root",
+      "inputs": ["s1ParentTestCase_out.csv", "join", "s1ParentTestCase_out2.csv"],
+      "request": {
+        "method": "GET",
+    ...
+      "response": {
+        "status": {
+          "Equals": 200
+        },
+    ...
+  }
+]
+```
+```js
+[
+  {
+    "TestCase-Syntax-dt1-02": {
+      "priority": "2",
+      "parentTestCase": "TestCase-Syntax-dt1-01",
+      "inputs": ["s1ParentTestCase_out.csv", "join", "s1ParentTestCase_out2.csv"],
+      "request": {
+        "method": "GET",
+    ...
+      "response": {
+        "status": {
+          "Equals": 500
+        },
+    ...
+  }
+]
+```
+
+
 ### 1. Getting Started  
 
 ### 2. Tutorials  
@@ -75,15 +141,15 @@
   
 **3.2 Fields:** 
 - priority `(required)`  
-- parentTestCase  
+- parentTestCase `(required, current case's parent, represents the dependency)`   
 - inputs  
-- request  
-  - method `(GET|POST|PUT|DELETE)`  
-  - path  
+- request `(required)` 
+  - method `(required, GET|POST|PUT|DELETE)`  
+  - path  `(required, url)`
   - headers  
   - queryString  
   - payload `(required for PSOT/PUT body)`  
-- response  
+- response  `(required)` 
   - status `(200, 201, etc.)`  
   - headers  
   - body `(response body)` 
