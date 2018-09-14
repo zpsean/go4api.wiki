@@ -91,7 +91,7 @@ The related Data has three sources with lookup sequence: `config.json` -> `syste
 `system environment variable` has prefix `go4_*`, which is suitable for some confidential information like token or password:
 ```js
 $ export
-declare -x go4_authorization="Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOi ..."
+go4_authorization="Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOi ..."
 ```
 
 For example:  
