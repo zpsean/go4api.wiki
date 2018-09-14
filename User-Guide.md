@@ -75,8 +75,27 @@
 ]
 ```
 
-**Test Case Json with Variables driven by related Data file (.csv)**  
-Json file with variables `{{.xxx}}`  
+**Test Case Json with Variables driven by related Data file**  
+The related Data has three sources with lookup sequence: `config.json` -> `system environment variable` -> `data file (.csv)`, but latter will override former one.
+`config.json` has layout:
+```js
+{
+    "DEV": {
+    	"baseUrl": "https://api.douban.com"
+    },
+    "QA": {
+    	"baseUrl": "https://api.douban.com"
+    }
+}
+```
+`system environment variable` has prefix go4_*, which is suitable for some confidential information like token or password:
+```js
+$ export
+declare -x go4_authorization="Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOi ..."
+```
+
+For example:  
+- Json file with variables `{{.xxx}}`  
 ```js
 [
   {
@@ -95,7 +114,7 @@ Json file with variables `{{.xxx}}`
   }
 ]
 ```
-Data file (.csv)
+- Data file (.csv)
 ```csv
 tcid,priority,parentTestCase,statuscode
 dt1-01,1,root,200
