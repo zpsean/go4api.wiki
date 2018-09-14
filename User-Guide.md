@@ -75,8 +75,10 @@
 ]
 ```
 
-**Test Case Json with Variables driven by related Data file**  
+**Test Case Json with Variables driven by related Data**  
+
 The related Data has three sources with lookup sequence: `config.json` -> `system environment variable` -> `data file (.csv)`, but latter will override former one.  
+
 `config.json` has layout:
 ```js
 {
