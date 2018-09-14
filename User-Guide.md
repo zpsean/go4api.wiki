@@ -120,7 +120,7 @@ tcid,priority,parentTestCase,statuscode
 dt1-01,1,root,200
 dt1-02,2,TestCase-Syntax-dt1-01,400
 ```
-Two Test Cases will be generated based on the rows in Data file, they are:
+- Two Test Cases will be generated based on the rows in Data file, they are:
 ```js
 [
   {
