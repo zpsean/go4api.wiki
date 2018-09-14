@@ -76,7 +76,7 @@
 ```
 
 **Test Case Json with Variables driven by related Data file**  
-The related Data has three sources with lookup sequence: `config.json` -> `system environment variable` -> `data file (.csv)`, but latter will override former one.
+The related Data has three sources with lookup sequence: `config.json` -> `system environment variable` -> `data file (.csv)`, but latter will override former one.  
 `config.json` has layout:
 ```js
 {
@@ -88,7 +88,7 @@ The related Data has three sources with lookup sequence: `config.json` -> `syste
     }
 }
 ```
-`system environment variable` has prefix go4_*, which is suitable for some confidential information like token or password:
+`system environment variable` has prefix `go4_*`, which is suitable for some confidential information like token or password:
 ```js
 $ export
 declare -x go4_authorization="Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOi ..."
