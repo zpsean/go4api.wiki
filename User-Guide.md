@@ -187,19 +187,19 @@ Options:
   -baseUrl string
       the baseUrl
   -c string
-      the path which test config in (default "/Users/pingzhu/Downloads/go/src/go4api/testconfig")
+      the path which test config in (default "$GOPATH/src/go4api/testconfig")
   -cl int
       concurrency limitation (default 100)
   
   -r string
-      the path which test results in (default "/Users/pingzhu/Downloads/go/src/go4api/testresults")
+      the path which test results in (default "$GOPATH/src/go4api/testresults")
 
   -tc string
-      the path which test json in (default "/Users/pingzhu/Downloads/go/src/go4api/testcase")
+      the path which test json in (default "$GOPATH/src/go4api/testcase")
   -testEnv string
       the testEnv, i.e. dev, qa, uat, etc. (default "QA")
   -tr string
-      the path which test resource in (default "/Users/pingzhu/Downloads/go/src/go4api/testresource")
+      the path which test resource in (default "$GOPATH/src/go4api/testresource")
 ```
 ```js
 Command: convert
