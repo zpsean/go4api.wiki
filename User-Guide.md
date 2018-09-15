@@ -163,6 +163,8 @@ dt1-02,2,TestCase-Syntax-dt1-01,400
 
 ### 1. Getting Started  
 
+Please refer to `Install and Run`, `Quick start` in page [Tab Code](https://github.com/zpsean/go4api)
+
 ### 2. Command Options  
 ```js
 $./go4api -h
