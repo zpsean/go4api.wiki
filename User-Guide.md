@@ -3,7 +3,7 @@
 ### Contents  
 - [Syntax](#syntax)
 - [Getting Started](#1-getting-started)
-- [Options](#2-options)
+- [Command Options](#2-command-options)
 - [Test Case Json Layout and Fields](#3-test-case-json-layout-and-fields)
 - [Results lookup path in response body](#4-results-lookup-path-in-response-body)
 - [Inputs](#5-inputs)
@@ -163,7 +163,7 @@ dt1-02,2,TestCase-Syntax-dt1-01,400
 
 ### 1. Getting Started  
 
-### 2. Options  
+### 2. Command Options  
 ```js
 $./go4api -h
 
@@ -175,7 +175,8 @@ Usage:
 Available Commands:
   run         Start a load test
   convert     Convert a HAR file / Swagger API file to a go4api Json test case
-
+```
+```js
 Command: run
 Usage: go4api -run [-hFMS] [-c config filename] [-t testcase path] [-d test resource path] [-r test results path] 
 
@@ -199,8 +200,8 @@ Options:
       the testEnv, i.e. dev, qa, uat, etc. (default "QA")
   -tr string
       the path which test resource in (default "/Users/pingzhu/Downloads/go/src/go4api/testresource")
-
-
+```
+```js
 Command: convert
 Usage: go4api -convert [-harfile har filename] [-swaggerfile swagger api filename]
 
