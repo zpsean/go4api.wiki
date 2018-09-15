@@ -3,7 +3,7 @@
 ### Contents  
 - [Syntax](#syntax)
 - [Getting Started](#1-getting-started)
-- [Tutorials](#2-tutorials)
+- [Options](#2-options)
 - [Test Case Json Layout and Fields](#3-test-case-json-layout-and-fields)
 - [Results lookup path in response body](#4-results-lookup-path-in-response-body)
 - [Inputs](#5-inputs)
@@ -163,7 +163,52 @@ dt1-02,2,TestCase-Syntax-dt1-01,400
 
 ### 1. Getting Started  
 
-### 2. Tutorials  
+### 2. Options  
+```js
+$./go4api -h
+
+go4api version: 0.15.0
+
+Usage:
+  go4api [command] [options]
+
+Available Commands:
+  run         Start a load test
+  convert     Convert a HAR file / Swagger API file to a go4api Json test case
+
+Command: run
+Usage: go4api -run [-hFMS] [-c config filename] [-t testcase path] [-d test resource path] [-r test results path] 
+
+Options:
+  -F  if to run the Fuzz test
+  -M  if to run the Mutation test
+  -S  if the target cases are for scenarios, which have data dependency
+  -baseUrl string
+      the baseUrl
+  -c string
+      the path which test config in (default "/Users/pingzhu/Downloads/go/src/go4api/testconfig")
+  -cl int
+      concurrency limitation (default 100)
+  
+  -r string
+      the path which test results in (default "/Users/pingzhu/Downloads/go/src/go4api/testresults")
+
+  -tc string
+      the path which test json in (default "/Users/pingzhu/Downloads/go/src/go4api/testcase")
+  -testEnv string
+      the testEnv, i.e. dev, qa, uat, etc. (default "QA")
+  -tr string
+      the path which test resource in (default "/Users/pingzhu/Downloads/go/src/go4api/testresource")
+
+
+Command: convert
+Usage: go4api -convert [-harfile har filename] [-swaggerfile swagger api filename]
+
+Options:
+  -harfile string    	
+  -swaggerfile string
+    	har file name to be converted
+```
 
 ### 3. Test Case Json Layout and Fields   
   
