@@ -4,7 +4,7 @@
             "Equals": "_null_key_"
           }
 ```
-- **\_null_value_**: Used for json path exist, but value is null
+- **\_null_value_**: Used for json path exists, but value is null
 ```js
           "$(body).superKey": {
             "Equals": "_null_value_"
