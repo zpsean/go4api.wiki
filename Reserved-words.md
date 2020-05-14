@@ -16,7 +16,7 @@
             "Equals": "_ignore_assertion_"
           }
 ```
-- **\_\_keys_count_**: Used to count the keys (direct keys) for a map (json)
+- **\_\_keys_count_**: Used to count the keys (direct child keys) for a map or array
 ```js
           "$(body).superKey.__keys_count_": {
             "Equals": 5
