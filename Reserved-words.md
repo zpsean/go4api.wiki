@@ -21,7 +21,7 @@
           "$(body).superKey.__keys_count_": {
             "Equals": 5
           },
-          "$(body).__keys_count_": {
+          "$(body)._keys_count_": {
             "Equals": 12
           }
 ```
