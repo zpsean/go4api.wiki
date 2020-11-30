@@ -18,7 +18,7 @@
 ```
 - **\_\_keys_count_**: Used to count the keys (direct child keys) for a map or array
 ```js
-          "$(body).superKey.__keys_count_": {
+          "$(body).superKey._keys_count_": {
             "Equals": 5
           },
           "$(body)._keys_count_": {
